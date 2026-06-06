@@ -54,7 +54,7 @@ def run_seed():
             ("Pizza Napolitana",     2100.0, [("Muzzarella", 0.4), ("Harina", 0.3), ("Salsa de tomate", 0.15), ("Aceitunas", 0.1), ("Aceite", 0.02)]),
             ("Pizza Especial",       2500.0, [("Muzzarella", 0.5), ("Harina", 0.3), ("Salsa de tomate", 0.15), ("Jamón", 0.15), ("Aceitunas", 0.1), ("Aceite", 0.02)]),
             ("Empanadas x6 Carne",   1400.0, [("Carne picada", 0.3), ("Harina", 0.25), ("Cebolla", 0.1), ("Aceite", 0.03)]),
-            ("Empanadas x6 Jamón",   1300.0, [("Jamón", 0.25), ("Harina", 0.25), ("Muzzarella", 0.2), ("Aceite", 0.03)]),
+            ("Empanadas x6 Jamón",   1800.0, [("Jamón", 0.18), ("Harina", 0.25), ("Muzzarella", 0.15), ("Aceite", 0.03)]),
             ("Fugazza",              1600.0, [("Harina", 0.35), ("Muzzarella", 0.3), ("Cebolla", 0.2), ("Aceite", 0.03)]),
         ]
         prods = []
